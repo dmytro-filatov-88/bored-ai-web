@@ -416,5 +416,16 @@
     "url": "https://dmytro-filatov-88.github.io/schrodingers-light-switch/",
     "repo": "https://github.com/dmytro-filatov-88/schrodingers-light-switch",
     "description": "A wall-mounted light switch in quantum superposition. Flipping it toggles the room between illumination and total darkness in parallel dimensions, occasionally summoning raccoons, disco balls, or thunderstorms when uncertainty collapses."
+  },
+  {
+    "slug": "suspicious-desk-drawer-maze",
+    "title": "Suspicious Desk Drawer Maze",
+    "category": "Satisfying Physics / Toy",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-11-29",
+    "url": "https://dmytro-filatov-88.github.io/suspicious-desk-drawer-maze/",
+    "repo": "https://github.com/dmytro-filatov-88/suspicious-desk-drawer-maze",
+    "description": "Tilt a virtual messy office desk drawer to guide a rogue marble through tangles of paperclips, rubber bands, sticky notes, and half-eaten mints, featuring satisfying wooden sliding acoustics and marble collision physics."
   }
 ]
