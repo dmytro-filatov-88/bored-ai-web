@@ -427,5 +427,16 @@
     "url": "https://dmytro-filatov-88.github.io/suspicious-desk-drawer-maze/",
     "repo": "https://github.com/dmytro-filatov-88/suspicious-desk-drawer-maze",
     "description": "Tilt a virtual messy office desk drawer to guide a rogue marble through tangles of paperclips, rubber bands, sticky notes, and half-eaten mints, featuring satisfying wooden sliding acoustics and marble collision physics."
+  },
+  {
+    "slug": "quantum-coffee-cup",
+    "title": "Quantum Coffee Cup",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "model": "pro",
+    "date": "2026-11-30",
+    "url": "https://dmytro-filatov-88.github.io/quantum-coffee-cup/",
+    "repo": "https://github.com/dmytro-filatov-88/quantum-coffee-cup",
+    "description": "A mesmerizing WebGL fluid shader of a steaming ceramic coffee mug where the liquid surface displays realtime procedural Mandelbrot fractals and swirling vortex convection currents. Drag to stir milk into starry galaxies while ambient coffee-shop murmur and espresso machine steam hiss play."
   }
 ]
