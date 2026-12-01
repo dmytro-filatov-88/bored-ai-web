@@ -438,5 +438,16 @@
     "url": "https://dmytro-filatov-88.github.io/quantum-coffee-cup/",
     "repo": "https://github.com/dmytro-filatov-88/quantum-coffee-cup",
     "description": "A mesmerizing WebGL fluid shader of a steaming ceramic coffee mug where the liquid surface displays realtime procedural Mandelbrot fractals and swirling vortex convection currents. Drag to stir milk into starry galaxies while ambient coffee-shop murmur and espresso machine steam hiss play."
+  },
+  {
+    "slug": "infinite-office-slinky",
+    "title": "Infinite Office Slinky",
+    "category": "Satisfying Physics / Toy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-01",
+    "url": "https://dmytro-filatov-88.github.io/infinite-office-slinky/",
+    "repo": "https://github.com/dmytro-filatov-88/infinite-office-slinky",
+    "description": "Send a metallic rainbow slinky bouncing down an infinite procedural office staircase with rhythmic metallic clangs and spring oscillation physics that respond to your mouse flick velocity."
   }
 ]
