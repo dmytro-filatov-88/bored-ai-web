@@ -449,5 +449,16 @@
     "url": "https://dmytro-filatov-88.github.io/infinite-office-slinky/",
     "repo": "https://github.com/dmytro-filatov-88/infinite-office-slinky",
     "description": "Send a metallic rainbow slinky bouncing down an infinite procedural office staircase with rhythmic metallic clangs and spring oscillation physics that respond to your mouse flick velocity."
+  },
+  {
+    "slug": "overly-dramatic-alarm-clock",
+    "title": "Overly Dramatic Alarm Clock",
+    "category": "Absurd / Audio Madness",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-02",
+    "url": "https://dmytro-filatov-88.github.io/overly-dramatic-alarm-clock/",
+    "repo": "https://github.com/dmytro-filatov-88/overly-dramatic-alarm-clock",
+    "description": "A bedside alarm clock that wakes you up with symphonic gong explosions, marching band snare rolls, and air raid sirens, requiring you to violently smash or drag its snooze button across the room before it detonates."
   }
 ]
