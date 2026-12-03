@@ -460,5 +460,16 @@
     "url": "https://dmytro-filatov-88.github.io/overly-dramatic-alarm-clock/",
     "repo": "https://github.com/dmytro-filatov-88/overly-dramatic-alarm-clock",
     "description": "A bedside alarm clock that wakes you up with symphonic gong explosions, marching band snare rolls, and air raid sirens, requiring you to violently smash or drag its snooze button across the room before it detonates."
+  },
+  {
+    "slug": "generative-botanical-terrarium",
+    "title": "Generative Botanical Terrarium",
+    "category": "Generative Art / Zen Toy",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-03",
+    "url": "https://dmytro-filatov-88.github.io/generative-botanical-terrarium/",
+    "repo": "https://github.com/dmytro-filatov-88/generative-botanical-terrarium",
+    "description": "A sealed glass jar containing procedural ferns, moss, and bioluminescent mushrooms that grow and branch organically over time, reacting to gentle mouse-tap condensation droplets and soothing ambient forest soundscapes."
   }
 ]
