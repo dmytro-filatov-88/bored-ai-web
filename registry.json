@@ -471,5 +471,16 @@
     "url": "https://dmytro-filatov-88.github.io/generative-botanical-terrarium/",
     "repo": "https://github.com/dmytro-filatov-88/generative-botanical-terrarium",
     "description": "A sealed glass jar containing procedural ferns, moss, and bioluminescent mushrooms that grow and branch organically over time, reacting to gentle mouse-tap condensation droplets and soothing ambient forest soundscapes."
+  },
+  {
+    "slug": "office-chair-racing",
+    "title": "Office Chair Racing Simulator",
+    "category": "Satisfying Physics / Arcade Toy",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-04",
+    "url": "https://dmytro-filatov-88.github.io/office-chair-racing/",
+    "repo": "https://github.com/dmytro-filatov-88/office-chair-racing",
+    "description": "Navigate a squeaky wheeled office chair down a linoleum hallway obstacle course of stray backpacks, open file drawers, and wandering interns, managing caster drift and desk fan propulsion."
   }
 ]
