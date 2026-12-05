@@ -1,14 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "Infinite Cat Piano",
-    "slug": "infinite-cat-piano",
-    "category": "Web Audio Madness",
-    "complexity": "simple",
-    "description": "A virtual piano where every key press plays pitch-shifted meows, purrs, and yowls synthesized via Web Audio formants, allowing you to compose majestic feline concertos on the fly."
-  },
-  {
-    "rank": 2,
     "title": "Hypnotic Kinetic Pendulum Wave",
     "slug": "hypnotic-kinetic-pendulum",
     "category": "Generative Art / Shaders",
@@ -16,7 +8,7 @@
     "description": "A mesmerizing WebGL simulation of 32 uncoupled pendulums of slightly varying lengths swinging in unison to create gorgeous recurring traveling waves, Lissajous curves, and hypnotic geometric choreography."
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "Existential Rubber Ducky",
     "slug": "existential-rubber-ducky",
     "category": "Absurd / Interactive Comedy",
@@ -24,7 +16,7 @@
     "description": "A bathtub rubber duck that floats alongside you while whispering uncomfortably profound philosophical questions through synthesized water-muffled quacks."
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "Haunted Fax Machine",
     "slug": "haunted-fax-machine",
     "category": "Web Audio Madness",
@@ -32,7 +24,7 @@
     "description": "Feed blank pages into an ancient beige thermal fax machine that screeches 56k handshake melodies and slowly prints cursed geometric mandalas, cryptic horoscopes, and ASCII ghosts from the 1990s."
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "Laser Pointer Cat Chaos",
     "slug": "laser-pointer-cat-chaos",
     "category": "Satisfying Physics / Toy",
@@ -40,7 +32,7 @@
     "description": "Drag a glowing red laser dot across a living room rug while a hyperactive orange tabby physics-cat chases it with chaotic blur speeds, cartoon skids, and hilarious squeaky mew audio."
   },
   {
-    "rank": 6,
+    "rank": 5,
     "title": "Glitchy Elevator Symphony",
     "slug": "glitchy-elevator-symphony",
     "category": "Web Audio Madness",
@@ -48,7 +40,7 @@
     "description": "An elevator control panel where pressing buttons triggers warped tape-delay elevator chimes, flickering fluorescent light buzzes, and surreal announcements from alternate dimensions."
   },
   {
-    "rank": 7,
+    "rank": 6,
     "title": "Bioluminescent Coral Reef Shader",
     "slug": "bioluminescent-coral-reef",
     "category": "Generative Art / Shaders",
@@ -56,7 +48,7 @@
     "description": "A realtime WebGL raymarched underwater cavern teeming with procedural reaction-diffusion coral polyps that pulse and ripple with neon plankton trails when disturbed by your cursor currents and deep-sea sonar chimes."
   },
   {
-    "rank": 8,
+    "rank": 7,
     "title": "Bureaucratic Stamp Simulator",
     "slug": "bureaucratic-stamp-simulator",
     "category": "Absurd / Satire Game",
@@ -64,7 +56,7 @@
     "description": "Slam heavy wooden stamps (\"DENIED\", \"APPROVED IN TRIPLICATE\", \"LOST IN TRANSIT\") onto endless stacks of ridiculous paperwork with satisfying ink-splat particles and booming office echo acoustics."
   },
   {
-    "rank": 9,
+    "rank": 8,
     "title": "Melodramatic Cactus Hugger",
     "slug": "melodramatic-cactus-hugger",
     "category": "Absurd / Interactive Comedy",
@@ -72,7 +64,7 @@
     "description": "Try to give an emotional embrace to a lonely potted house cactus that responds with theatrical gasps, prickly shivers, and overly dramatic soap-opera monologues."
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "Sentient Spreadsheet Auditor",
     "slug": "sentient-spreadsheet-auditor",
     "category": "Absurd / Interactive Comedy",
@@ -80,7 +72,7 @@
     "description": "A corporate spreadsheet cell that actively watches your financial budget entries and gaslights you about your spending habits with judgmental popup comments and passive-aggressive formula errors."
   },
   {
-    "rank": 11,
+    "rank": 10,
     "title": "Kinetic Magnetic Sand Sculpture",
     "slug": "kinetic-magnetic-sand-sculpture",
     "category": "Satisfying Physics / Zen Toy",
@@ -88,7 +80,7 @@
     "description": "Drag a magnetized stylus across an endless tray of fine iron filings to sculpt shifting topographical pyramids and spikes that respond to simulated magnetic fields and soft metallic chimes."
   },
   {
-    "rank": 12,
+    "rank": 11,
     "title": "Procedural Stained Glass Cathedral",
     "slug": "procedural-stained-glass-cathedral",
     "category": "Generative Art / Shaders",
@@ -96,7 +88,7 @@
     "description": "A realtime WebGL stained glass shader that generates infinitely intricate Gothic rose windows shifting colors as virtual sunlight sweeps across the vaulted cathedral ceiling."
   },
   {
-    "rank": 13,
+    "rank": 12,
     "title": "Suspicious Mirror Reflection",
     "slug": "suspicious-mirror-reflection",
     "category": "Absurd / Satire Game",
@@ -104,7 +96,7 @@
     "description": "Look into a vintage virtual vanity mirror where your cursor reflection occasionally lags behind, blinks independently, or judges your outfit with raised eyebrows and silent sighs."
   },
   {
-    "rank": 14,
+    "rank": 13,
     "title": "Wobbling Cafeteria Tray",
     "slug": "wobbling-cafeteria-tray",
     "category": "Satisfying Physics / Arcade Toy",

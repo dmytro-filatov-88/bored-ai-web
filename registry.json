@@ -482,5 +482,16 @@
     "url": "https://dmytro-filatov-88.github.io/office-chair-racing/",
     "repo": "https://github.com/dmytro-filatov-88/office-chair-racing",
     "description": "Navigate a squeaky wheeled office chair down a linoleum hallway obstacle course of stray backpacks, open file drawers, and wandering interns, managing caster drift and desk fan propulsion."
+  },
+  {
+    "slug": "infinite-cat-piano",
+    "title": "Infinite Cat Piano",
+    "category": "Web Audio Madness",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-05",
+    "url": "https://dmytro-filatov-88.github.io/infinite-cat-piano/",
+    "repo": "https://github.com/dmytro-filatov-88/infinite-cat-piano",
+    "description": "A virtual piano where every key press plays pitch-shifted meows, purrs, and yowls synthesized via Web Audio formants, allowing you to compose majestic feline concertos on the fly."
   }
 ]
