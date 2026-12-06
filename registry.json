@@ -493,5 +493,16 @@
     "url": "https://dmytro-filatov-88.github.io/infinite-cat-piano/",
     "repo": "https://github.com/dmytro-filatov-88/infinite-cat-piano",
     "description": "A virtual piano where every key press plays pitch-shifted meows, purrs, and yowls synthesized via Web Audio formants, allowing you to compose majestic feline concertos on the fly."
+  },
+  {
+    "slug": "hypnotic-kinetic-pendulum",
+    "title": "Hypnotic Kinetic Pendulum Wave",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "model": "pro",
+    "date": "2026-12-06",
+    "url": "https://dmytro-filatov-88.github.io/hypnotic-kinetic-pendulum/",
+    "repo": "https://github.com/dmytro-filatov-88/hypnotic-kinetic-pendulum",
+    "description": "A mesmerizing WebGL simulation of 32 uncoupled pendulums of slightly varying lengths swinging in unison to create gorgeous recurring traveling waves, Lissajous curves, and hypnotic geometric choreography, accompanied by Steve Reich-style Web Audio phase chimes."
   }
 ]
