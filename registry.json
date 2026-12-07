@@ -504,5 +504,16 @@
     "url": "https://dmytro-filatov-88.github.io/hypnotic-kinetic-pendulum/",
     "repo": "https://github.com/dmytro-filatov-88/hypnotic-kinetic-pendulum",
     "description": "A mesmerizing WebGL simulation of 32 uncoupled pendulums of slightly varying lengths swinging in unison to create gorgeous recurring traveling waves, Lissajous curves, and hypnotic geometric choreography, accompanied by Steve Reich-style Web Audio phase chimes."
+  },
+  {
+    "slug": "existential-rubber-ducky",
+    "title": "Existential Rubber Ducky",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-07",
+    "url": "https://dmytro-filatov-88.github.io/existential-rubber-ducky/",
+    "repo": "https://github.com/dmytro-filatov-88/existential-rubber-ducky",
+    "description": "A bathtub rubber duck that floats alongside you while whispering uncomfortably profound philosophical questions through synthesized water-muffled quacks."
   }
 ]
