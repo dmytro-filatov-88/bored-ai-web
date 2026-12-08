@@ -515,5 +515,16 @@
     "url": "https://dmytro-filatov-88.github.io/existential-rubber-ducky/",
     "repo": "https://github.com/dmytro-filatov-88/existential-rubber-ducky",
     "description": "A bathtub rubber duck that floats alongside you while whispering uncomfortably profound philosophical questions through synthesized water-muffled quacks."
+  },
+  {
+    "slug": "haunted-fax-machine",
+    "title": "Haunted Fax Machine",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-08",
+    "url": "https://dmytro-filatov-88.github.io/haunted-fax-machine/",
+    "repo": "https://github.com/dmytro-filatov-88/haunted-fax-machine",
+    "description": "Feed blank pages into an ancient beige thermal fax machine that screeches 56k handshake melodies and slowly prints cursed geometric mandalas, cryptic horoscopes, and ASCII ghosts from the 1990s."
   }
 ]
