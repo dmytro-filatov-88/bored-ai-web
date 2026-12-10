@@ -537,5 +537,16 @@
     "url": "https://dmytro-filatov-88.github.io/laser-pointer-cat-chaos/",
     "repo": "https://github.com/dmytro-filatov-88/laser-pointer-cat-chaos",
     "description": "Drag a glowing red laser dot across a living room rug while a hyperactive orange tabby physics-cat chases it with chaotic blur speeds, cartoon skids, and hilarious squeaky mew audio."
+  },
+  {
+    "slug": "glitchy-elevator-symphony",
+    "title": "Glitchy Elevator Symphony",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-10",
+    "url": "https://dmytro-filatov-88.github.io/glitchy-elevator-symphony/",
+    "repo": "https://github.com/dmytro-filatov-88/glitchy-elevator-symphony",
+    "description": "An elevator control panel where pressing buttons triggers warped tape-delay elevator chimes, flickering fluorescent light buzzes, and surreal announcements from alternate dimensions."
   }
 ]

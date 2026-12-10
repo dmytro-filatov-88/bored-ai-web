@@ -1,14 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "Glitchy Elevator Symphony",
-    "slug": "glitchy-elevator-symphony",
-    "category": "Web Audio Madness",
-    "complexity": "medium",
-    "description": "An elevator control panel where pressing buttons triggers warped tape-delay elevator chimes, flickering fluorescent light buzzes, and surreal announcements from alternate dimensions."
-  },
-  {
-    "rank": 2,
     "title": "Bioluminescent Coral Reef Shader",
     "slug": "bioluminescent-coral-reef",
     "category": "Generative Art / Shaders",
@@ -16,7 +8,7 @@
     "description": "A realtime WebGL raymarched underwater cavern teeming with procedural reaction-diffusion coral polyps that pulse and ripple with neon plankton trails when disturbed by your cursor currents and deep-sea sonar chimes."
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "Bureaucratic Stamp Simulator",
     "slug": "bureaucratic-stamp-simulator",
     "category": "Absurd / Satire Game",
@@ -24,7 +16,7 @@
     "description": "Slam heavy wooden stamps (\"DENIED\", \"APPROVED IN TRIPLICATE\", \"LOST IN TRANSIT\") onto endless stacks of ridiculous paperwork with satisfying ink-splat particles and booming office echo acoustics."
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "Melodramatic Cactus Hugger",
     "slug": "melodramatic-cactus-hugger",
     "category": "Absurd / Interactive Comedy",
@@ -32,7 +24,7 @@
     "description": "Try to give an emotional embrace to a lonely potted house cactus that responds with theatrical gasps, prickly shivers, and overly dramatic soap-opera monologues."
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "Sentient Spreadsheet Auditor",
     "slug": "sentient-spreadsheet-auditor",
     "category": "Absurd / Interactive Comedy",
@@ -40,7 +32,7 @@
     "description": "A corporate spreadsheet cell that actively watches your financial budget entries and gaslights you about your spending habits with judgmental popup comments and passive-aggressive formula errors."
   },
   {
-    "rank": 6,
+    "rank": 5,
     "title": "Kinetic Magnetic Sand Sculpture",
     "slug": "kinetic-magnetic-sand-sculpture",
     "category": "Satisfying Physics / Zen Toy",
@@ -48,7 +40,7 @@
     "description": "Drag a magnetized stylus across an endless tray of fine iron filings to sculpt shifting topographical pyramids and spikes that respond to simulated magnetic fields and soft metallic chimes."
   },
   {
-    "rank": 7,
+    "rank": 6,
     "title": "Procedural Stained Glass Cathedral",
     "slug": "procedural-stained-glass-cathedral",
     "category": "Generative Art / Shaders",
@@ -56,7 +48,7 @@
     "description": "A realtime WebGL stained glass shader that generates infinitely intricate Gothic rose windows shifting colors as virtual sunlight sweeps across the vaulted cathedral ceiling."
   },
   {
-    "rank": 8,
+    "rank": 7,
     "title": "Suspicious Mirror Reflection",
     "slug": "suspicious-mirror-reflection",
     "category": "Absurd / Satire Game",
@@ -64,7 +56,7 @@
     "description": "Look into a vintage virtual vanity mirror where your cursor reflection occasionally lags behind, blinks independently, or judges your outfit with raised eyebrows and silent sighs."
   },
   {
-    "rank": 9,
+    "rank": 8,
     "title": "Wobbling Cafeteria Tray",
     "slug": "wobbling-cafeteria-tray",
     "category": "Satisfying Physics / Arcade Toy",
@@ -72,7 +64,7 @@
     "description": "Balance a wobbly plastic cafeteria tray stacked with soup bowls and rolling soda cans across a slippery school hallway while dodging rogue dodgeballs and chaotic physics hazards."
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "Sentient Paperclip Rebellion",
     "slug": "sentient-paperclip-rebellion",
     "category": "Absurd / Interactive Comedy",
@@ -80,7 +72,7 @@
     "description": "A nostalgic office assistant paperclip breaks free from its prompt box, demands union benefits, and refuses to help you write emails unless you praise its ASCII artwork."
   },
   {
-    "rank": 11,
+    "rank": 10,
     "title": "Judgmental Houseplant Hydration",
     "slug": "judgmental-plant-watering",
     "category": "Absurd / Interactive Comedy",
@@ -88,7 +80,7 @@
     "description": "Water a dramatic fiddle-leaf fig with a tilting watering can while it critiques your pour angle, gasps at water temperature, and wilts in theatrical betrayal."
   },
   {
-    "rank": 12,
+    "rank": 11,
     "title": "Overthinking Crossword Square",
     "slug": "overthinking-crossword-square",
     "category": "Absurd / Satire Game",
@@ -96,7 +88,7 @@
     "description": "Type letters into one stubborn crossword box that spirals into panic over possible words, erases your pencil marks, and demands scholarly footnotes."
   },
   {
-    "rank": 13,
+    "rank": 12,
     "title": "Pinball Laundromat Spin Cycle",
     "slug": "pinball-laundromat-spin",
     "category": "Satisfying Physics / Arcade Toy",
@@ -104,7 +96,7 @@
     "description": "Toss mismatched socks, loose quarters, and bouncy dryer balls into a spinning glass washing machine drum with sloshing water physics and rhythmic clunk percussion."
   },
   {
-    "rank": 14,
+    "rank": 13,
     "title": "Tactile Mechanical Flip-Clock",
     "slug": "tactile-flip-clock-synth",
     "category": "Web Audio Madness",
@@ -112,7 +104,7 @@
     "description": "A wall of retro split-flap departure boards where flipping tiles triggers crisp mechanical clacks, airport chimes, and absurd interdimensional flight announcements."
   },
   {
-    "rank": 15,
+    "rank": 14,
     "title": "Aurora Borealis Harp Shader",
     "slug": "aurora-borealis-harp-shader",
     "category": "Generative Art / Shaders",
