@@ -548,5 +548,16 @@
     "url": "https://dmytro-filatov-88.github.io/glitchy-elevator-symphony/",
     "repo": "https://github.com/dmytro-filatov-88/glitchy-elevator-symphony",
     "description": "An elevator control panel where pressing buttons triggers warped tape-delay elevator chimes, flickering fluorescent light buzzes, and surreal announcements from alternate dimensions."
+  },
+  {
+    "slug": "bioluminescent-coral-reef",
+    "title": "Bioluminescent Coral Reef Shader",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "model": "pro",
+    "date": "2026-12-11",
+    "url": "https://dmytro-filatov-88.github.io/bioluminescent-coral-reef/",
+    "repo": "https://github.com/dmytro-filatov-88/bioluminescent-coral-reef",
+    "description": "A realtime WebGL raymarched underwater cavern teeming with procedural reaction-diffusion coral polyps that pulse and ripple with neon plankton trails when disturbed by your cursor currents and deep-sea sonar chimes."
   }
 ]
