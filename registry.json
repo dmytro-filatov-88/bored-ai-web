@@ -559,5 +559,16 @@
     "url": "https://dmytro-filatov-88.github.io/bioluminescent-coral-reef/",
     "repo": "https://github.com/dmytro-filatov-88/bioluminescent-coral-reef",
     "description": "A realtime WebGL raymarched underwater cavern teeming with procedural reaction-diffusion coral polyps that pulse and ripple with neon plankton trails when disturbed by your cursor currents and deep-sea sonar chimes."
+  },
+  {
+    "slug": "bureaucratic-stamp-simulator",
+    "title": "Bureaucratic Stamp Simulator",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-12",
+    "url": "https://dmytro-filatov-88.github.io/bureaucratic-stamp-simulator/",
+    "repo": "https://github.com/dmytro-filatov-88/bureaucratic-stamp-simulator",
+    "description": "Slam heavy wooden stamps (\"DENIED\", \"APPROVED IN TRIPLICATE\", \"LOST IN TRANSIT\") onto endless stacks of ridiculous paperwork with satisfying ink-splat particles and booming office echo acoustics."
   }
 ]
