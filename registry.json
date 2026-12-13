@@ -570,5 +570,16 @@
     "url": "https://dmytro-filatov-88.github.io/bureaucratic-stamp-simulator/",
     "repo": "https://github.com/dmytro-filatov-88/bureaucratic-stamp-simulator",
     "description": "Slam heavy wooden stamps (\"DENIED\", \"APPROVED IN TRIPLICATE\", \"LOST IN TRANSIT\") onto endless stacks of ridiculous paperwork with satisfying ink-splat particles and booming office echo acoustics."
+  },
+  {
+    "slug": "melodramatic-cactus-hugger",
+    "title": "Melodramatic Cactus Hugger",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-13",
+    "url": "https://dmytro-filatov-88.github.io/melodramatic-cactus-hugger/",
+    "repo": "https://github.com/dmytro-filatov-88/melodramatic-cactus-hugger",
+    "description": "Try to give an emotional embrace to a lonely potted house cactus that responds with theatrical gasps, prickly shivers, soap-opera spotlight monologues, spine flares, and a secret floral truce."
   }
 ]
