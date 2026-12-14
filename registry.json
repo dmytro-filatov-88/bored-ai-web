@@ -581,5 +581,16 @@
     "url": "https://dmytro-filatov-88.github.io/melodramatic-cactus-hugger/",
     "repo": "https://github.com/dmytro-filatov-88/melodramatic-cactus-hugger",
     "description": "Try to give an emotional embrace to a lonely potted house cactus that responds with theatrical gasps, prickly shivers, soap-opera spotlight monologues, spine flares, and a secret floral truce."
+  },
+  {
+    "slug": "sentient-spreadsheet-auditor",
+    "title": "Sentient Spreadsheet Auditor",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-14",
+    "url": "https://dmytro-filatov-88.github.io/sentient-spreadsheet-auditor/",
+    "repo": "https://github.com/dmytro-filatov-88/sentient-spreadsheet-auditor",
+    "description": "A corporate spreadsheet cell that actively watches your financial budget entries and gaslights you about your spending habits with judgmental popup comments, passive-aggressive formula errors, and secret audit sirens."
   }
 ]
