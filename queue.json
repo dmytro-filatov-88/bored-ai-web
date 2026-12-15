@@ -1,14 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "Kinetic Magnetic Sand Sculpture",
-    "slug": "kinetic-magnetic-sand-sculpture",
-    "category": "Satisfying Physics / Zen Toy",
-    "complexity": "medium",
-    "description": "Drag a magnetized stylus across an endless tray of fine iron filings to sculpt shifting topographical pyramids and spikes that respond to simulated magnetic fields and soft metallic chimes."
-  },
-  {
-    "rank": 2,
     "title": "Procedural Stained Glass Cathedral",
     "slug": "procedural-stained-glass-cathedral",
     "category": "Generative Art / Shaders",
@@ -16,7 +8,7 @@
     "description": "A realtime WebGL stained glass shader that generates infinitely intricate Gothic rose windows shifting colors as virtual sunlight sweeps across the vaulted cathedral ceiling."
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "Suspicious Mirror Reflection",
     "slug": "suspicious-mirror-reflection",
     "category": "Absurd / Satire Game",
@@ -24,7 +16,7 @@
     "description": "Look into a vintage virtual vanity mirror where your cursor reflection occasionally lags behind, blinks independently, or judges your outfit with raised eyebrows and silent sighs."
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "Wobbling Cafeteria Tray",
     "slug": "wobbling-cafeteria-tray",
     "category": "Satisfying Physics / Arcade Toy",
@@ -32,7 +24,7 @@
     "description": "Balance a wobbly plastic cafeteria tray stacked with soup bowls and rolling soda cans across a slippery school hallway while dodging rogue dodgeballs and chaotic physics hazards."
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "Sentient Paperclip Rebellion",
     "slug": "sentient-paperclip-rebellion",
     "category": "Absurd / Interactive Comedy",
@@ -40,7 +32,7 @@
     "description": "A nostalgic office assistant paperclip breaks free from its prompt box, demands union benefits, and refuses to help you write emails unless you praise its ASCII artwork."
   },
   {
-    "rank": 6,
+    "rank": 5,
     "title": "Judgmental Houseplant Hydration",
     "slug": "judgmental-plant-watering",
     "category": "Absurd / Interactive Comedy",
@@ -48,7 +40,7 @@
     "description": "Water a dramatic fiddle-leaf fig with a tilting watering can while it critiques your pour angle, gasps at water temperature, and wilts in theatrical betrayal."
   },
   {
-    "rank": 7,
+    "rank": 6,
     "title": "Overthinking Crossword Square",
     "slug": "overthinking-crossword-square",
     "category": "Absurd / Satire Game",
@@ -56,7 +48,7 @@
     "description": "Type letters into one stubborn crossword box that spirals into panic over possible words, erases your pencil marks, and demands scholarly footnotes."
   },
   {
-    "rank": 8,
+    "rank": 7,
     "title": "Pinball Laundromat Spin Cycle",
     "slug": "pinball-laundromat-spin",
     "category": "Satisfying Physics / Arcade Toy",
@@ -64,7 +56,7 @@
     "description": "Toss mismatched socks, loose quarters, and bouncy dryer balls into a spinning glass washing machine drum with sloshing water physics and rhythmic clunk percussion."
   },
   {
-    "rank": 9,
+    "rank": 8,
     "title": "Tactile Mechanical Flip-Clock",
     "slug": "tactile-flip-clock-synth",
     "category": "Web Audio Madness",
@@ -72,11 +64,59 @@
     "description": "A wall of retro split-flap departure boards where flipping tiles triggers crisp mechanical clacks, airport chimes, and absurd interdimensional flight announcements."
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "Aurora Borealis Harp Shader",
     "slug": "aurora-borealis-harp-shader",
     "category": "Generative Art / Shaders",
     "complexity": "complex",
     "description": "A realtime WebGL volumetric arctic sky shader where plucking glowing solar-wind ribbons sends rippling emerald-and-violet curtains and crystalline harmonic chords across the stars."
+  },
+  {
+    "rank": 10,
+    "title": "Overdramatic Thermostat Dial",
+    "slug": "overdramatic-thermostat-dial",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "description": "Twist a stubborn vintage wall thermostat where every single degree triggers passive-aggressive household lectures, frostbite warnings, or tropical heat-mirage alarms."
+  },
+  {
+    "rank": 11,
+    "title": "Overloaded Office Shredder",
+    "slug": "overloaded-office-shredder",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "description": "Feed endless absurd bureaucratic documents, embarrassing emails, and parking tickets into an industrial paper shredder with grinding motor noise, paper crunch physics, and smoke alarms."
+  },
+  {
+    "rank": 12,
+    "title": "Domino Slate Architect",
+    "slug": "domino-slate-architect",
+    "category": "Satisfying Physics / Zen Toy",
+    "complexity": "medium",
+    "description": "Paint winding paths of glossy porcelain dominoes across an endless slate table and tap the first tile to trigger cascading wooden clack arpeggios and chain-reaction toppling physics."
+  },
+  {
+    "rank": 13,
+    "title": "Unhelpful Museum Audio Guide",
+    "slug": "unhelpful-museum-guide",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "description": "Tap numbered plaques beside bizarre abstract sculptures while a pompous museum curator whispers wildly inaccurate art history backed by dramatic cello stings."
+  },
+  {
+    "rank": 14,
+    "title": "Tactile Abacus Looper",
+    "slug": "tactile-abacus-looper",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "description": "Slide heavy rosewood abacus beads across resonant brass rods to weave polyrhythmic wooden-clack percussion loops and warm marimba overtones."
+  },
+  {
+    "rank": 15,
+    "title": "Glitchy Time-Travel Clock",
+    "slug": "glitchy-time-travel-clock",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "description": "A WebGL raymarched grandfather clock floating in a temporal vortex where pulling clock hands warps spacetime, bends neon clock gears, and triggers echoing futuristic time chimes."
   }
 ]
