@@ -603,5 +603,16 @@
     "url": "https://dmytro-filatov-88.github.io/kinetic-magnetic-sand-sculpture/",
     "repo": "https://github.com/dmytro-filatov-88/kinetic-magnetic-sand-sculpture",
     "description": "Drag a magnetized stylus across an endless tray of fine iron filings to sculpt shifting topographical pyramids and spikes that respond to simulated magnetic fields and soft metallic chimes."
+  },
+  {
+    "slug": "procedural-stained-glass-cathedral",
+    "title": "Procedural Stained Glass Cathedral",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "model": "pro",
+    "date": "2026-12-16",
+    "url": "https://dmytro-filatov-88.github.io/procedural-stained-glass-cathedral/",
+    "repo": "https://github.com/dmytro-filatov-88/procedural-stained-glass-cathedral",
+    "description": "A realtime WebGL stained glass shader that generates infinitely intricate Gothic rose windows with leaded antique glass, volumetric sunlight god-rays sweeping across vaulted stone ceilings, and procedural pipe-organ & bell synthesis."
   }
 ]
