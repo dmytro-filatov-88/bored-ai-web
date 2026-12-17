@@ -614,5 +614,16 @@
     "url": "https://dmytro-filatov-88.github.io/procedural-stained-glass-cathedral/",
     "repo": "https://github.com/dmytro-filatov-88/procedural-stained-glass-cathedral",
     "description": "A realtime WebGL stained glass shader that generates infinitely intricate Gothic rose windows with leaded antique glass, volumetric sunlight god-rays sweeping across vaulted stone ceilings, and procedural pipe-organ & bell synthesis."
+  },
+  {
+    "slug": "suspicious-mirror-reflection",
+    "title": "Suspicious Mirror Reflection",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-17",
+    "url": "https://dmytro-filatov-88.github.io/suspicious-mirror-reflection/",
+    "repo": "https://github.com/dmytro-filatov-88/suspicious-mirror-reflection",
+    "description": "Look into a vintage virtual vanity mirror where your cursor reflection occasionally lags behind, blinks independently, or judges your outfit with raised eyebrows and silent sighs."
   }
 ]
