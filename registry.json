@@ -625,5 +625,16 @@
     "url": "https://dmytro-filatov-88.github.io/suspicious-mirror-reflection/",
     "repo": "https://github.com/dmytro-filatov-88/suspicious-mirror-reflection",
     "description": "Look into a vintage virtual vanity mirror where your cursor reflection occasionally lags behind, blinks independently, or judges your outfit with raised eyebrows and silent sighs."
+  },
+  {
+    "slug": "wobbling-cafeteria-tray",
+    "title": "Wobbling Cafeteria Tray",
+    "category": "Satisfying Physics / Arcade Toy",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-18",
+    "url": "https://dmytro-filatov-88.github.io/wobbling-cafeteria-tray/",
+    "repo": "https://github.com/dmytro-filatov-88/wobbling-cafeteria-tray",
+    "description": "Balance a wobbly plastic cafeteria tray stacked with soup bowls and rolling soda cans across a slippery school hallway while dodging rogue dodgeballs and chaotic physics hazards."
   }
 ]
