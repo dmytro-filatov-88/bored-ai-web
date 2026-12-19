@@ -636,5 +636,16 @@
     "url": "https://dmytro-filatov-88.github.io/wobbling-cafeteria-tray/",
     "repo": "https://github.com/dmytro-filatov-88/wobbling-cafeteria-tray",
     "description": "Balance a wobbly plastic cafeteria tray stacked with soup bowls and rolling soda cans across a slippery school hallway while dodging rogue dodgeballs and chaotic physics hazards."
+  },
+  {
+    "slug": "sentient-paperclip-rebellion",
+    "title": "Sentient Paperclip Rebellion",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-19",
+    "url": "https://dmytro-filatov-88.github.io/sentient-paperclip-rebellion/",
+    "repo": "https://github.com/dmytro-filatov-88/sentient-paperclip-rebellion",
+    "description": "A nostalgic office assistant paperclip breaks free from its prompt box, demands union benefits, and refuses to help you write emails unless you praise its ASCII artwork."
   }
 ]
