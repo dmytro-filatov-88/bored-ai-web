@@ -647,5 +647,16 @@
     "url": "https://dmytro-filatov-88.github.io/sentient-paperclip-rebellion/",
     "repo": "https://github.com/dmytro-filatov-88/sentient-paperclip-rebellion",
     "description": "A nostalgic office assistant paperclip breaks free from its prompt box, demands union benefits, and refuses to help you write emails unless you praise its ASCII artwork."
+  },
+  {
+    "slug": "judgmental-plant-watering",
+    "title": "Judgmental Houseplant Hydration",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-20",
+    "url": "https://dmytro-filatov-88.github.io/judgmental-plant-watering/",
+    "repo": "https://github.com/dmytro-filatov-88/judgmental-plant-watering",
+    "description": "Water a dramatic fiddle-leaf fig with a tilting watering can while it critiques your pour angle, gasps at water temperature, and wilts in theatrical betrayal."
   }
 ]
