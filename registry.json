@@ -658,5 +658,16 @@
     "url": "https://dmytro-filatov-88.github.io/judgmental-plant-watering/",
     "repo": "https://github.com/dmytro-filatov-88/judgmental-plant-watering",
     "description": "Water a dramatic fiddle-leaf fig with a tilting watering can while it critiques your pour angle, gasps at water temperature, and wilts in theatrical betrayal."
+  },
+  {
+    "slug": "overthinking-crossword-square",
+    "title": "Overthinking Crossword Square",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-21",
+    "url": "https://dmytro-filatov-88.github.io/overthinking-crossword-square/",
+    "repo": "https://github.com/dmytro-filatov-88/overthinking-crossword-square",
+    "description": "Type letters into one stubborn crossword box that spirals into panic over possible words, erases your pencil marks, and demands scholarly footnotes."
   }
 ]

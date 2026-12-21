@@ -1,14 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "Overthinking Crossword Square",
-    "slug": "overthinking-crossword-square",
-    "category": "Absurd / Satire Game",
-    "complexity": "simple",
-    "description": "Type letters into one stubborn crossword box that spirals into panic over possible words, erases your pencil marks, and demands scholarly footnotes."
-  },
-  {
-    "rank": 2,
     "title": "Pinball Laundromat Spin Cycle",
     "slug": "pinball-laundromat-spin",
     "category": "Satisfying Physics / Arcade Toy",
@@ -16,7 +8,7 @@
     "description": "Toss mismatched socks, loose quarters, and bouncy dryer balls into a spinning glass washing machine drum with sloshing water physics and rhythmic clunk percussion."
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "Tactile Mechanical Flip-Clock",
     "slug": "tactile-flip-clock-synth",
     "category": "Web Audio Madness",
@@ -24,7 +16,7 @@
     "description": "A wall of retro split-flap departure boards where flipping tiles triggers crisp mechanical clacks, airport chimes, and absurd interdimensional flight announcements."
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "Aurora Borealis Harp Shader",
     "slug": "aurora-borealis-harp-shader",
     "category": "Generative Art / Shaders",
@@ -32,7 +24,7 @@
     "description": "A realtime WebGL volumetric arctic sky shader where plucking glowing solar-wind ribbons sends rippling emerald-and-violet curtains and crystalline harmonic chords across the stars."
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "Overdramatic Thermostat Dial",
     "slug": "overdramatic-thermostat-dial",
     "category": "Absurd / Interactive Comedy",
@@ -40,7 +32,7 @@
     "description": "Twist a stubborn vintage wall thermostat where every single degree triggers passive-aggressive household lectures, frostbite warnings, or tropical heat-mirage alarms."
   },
   {
-    "rank": 6,
+    "rank": 5,
     "title": "Overloaded Office Shredder",
     "slug": "overloaded-office-shredder",
     "category": "Absurd / Satire Game",
@@ -48,7 +40,7 @@
     "description": "Feed endless absurd bureaucratic documents, embarrassing emails, and parking tickets into an industrial paper shredder with grinding motor noise, paper crunch physics, and smoke alarms."
   },
   {
-    "rank": 7,
+    "rank": 6,
     "title": "Domino Slate Architect",
     "slug": "domino-slate-architect",
     "category": "Satisfying Physics / Zen Toy",
@@ -56,7 +48,7 @@
     "description": "Paint winding paths of glossy porcelain dominoes across an endless slate table and tap the first tile to trigger cascading wooden clack arpeggios and chain-reaction toppling physics."
   },
   {
-    "rank": 8,
+    "rank": 7,
     "title": "Unhelpful Museum Audio Guide",
     "slug": "unhelpful-museum-guide",
     "category": "Absurd / Satire Game",
@@ -64,7 +56,7 @@
     "description": "Tap numbered plaques beside bizarre abstract sculptures while a pompous museum curator whispers wildly inaccurate art history backed by dramatic cello stings."
   },
   {
-    "rank": 9,
+    "rank": 8,
     "title": "Tactile Abacus Looper",
     "slug": "tactile-abacus-looper",
     "category": "Web Audio Madness",
@@ -72,11 +64,59 @@
     "description": "Slide heavy rosewood abacus beads across resonant brass rods to weave polyrhythmic wooden-clack percussion loops and warm marimba overtones."
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "Glitchy Time-Travel Clock",
     "slug": "glitchy-time-travel-clock",
     "category": "Generative Art / Shaders",
     "complexity": "complex",
     "description": "A WebGL raymarched grandfather clock floating in a temporal vortex where pulling clock hands warps spacetime, bends neon clock gears, and triggers echoing futuristic time chimes."
+  },
+  {
+    "rank": 10,
+    "title": "Autonomous Rubber Ducky Navigator",
+    "slug": "autonomous-rubber-ducky-navigator",
+    "category": "Satisfying Physics / Toy",
+    "complexity": "simple",
+    "description": "Guide a self-driving rubber duck across a treacherous desktop obstacle course of spilled coffee cups and paperclips using gentle wind puffs and tilting physics."
+  },
+  {
+    "rank": 11,
+    "title": "Existential Toaster Diagnostic",
+    "slug": "existential-toaster-diagnostic",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "description": "Run a high-stakes corporate diagnostic test on a burnt toaster that questions your life choices via dot-matrix printouts and blinking LED warning lights."
+  },
+  {
+    "rank": 12,
+    "title": "Generative Neon Kaleidoscopic Prism",
+    "slug": "generative-neon-kaleidoscopic-prism",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "description": "A realtime WebGL shader producing hypnotic geometric stained-glass mandalas that react to cursor velocity and multi-voice ambient synth chimes."
+  },
+  {
+    "rank": 13,
+    "title": "Squeaky Office Chair Orchestra",
+    "slug": "squeaky-office-chair-orchestra",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "description": "Spin and swivel an ergonomic office chair to trigger synchronized squeaky caster wheels, pneumatic hiss sounds, and funky bassline loops."
+  },
+  {
+    "rank": 14,
+    "title": "Infinite Bubble Wrap Symphony",
+    "slug": "infinite-bubble-wrap-symphony",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "description": "Pop endless sheets of glowing tactile bubble wrap where every simultaneous pop triggers cascading arpeggio chimes and satisfying tactile haptic snaps."
+  },
+  {
+    "rank": 15,
+    "title": "Suspicious Elevator Music Generator",
+    "slug": "suspicious-elevator-music-generator",
+    "category": "Absurd / Audio Madness",
+    "complexity": "simple",
+    "description": "Customize vintage elevator bossa nova loops by twisting jittery knobs that occasionally summon dramatic opera vocals or ominous police sirens."
   }
 ]
