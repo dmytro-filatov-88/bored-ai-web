@@ -669,5 +669,16 @@
     "url": "https://dmytro-filatov-88.github.io/overthinking-crossword-square/",
     "repo": "https://github.com/dmytro-filatov-88/overthinking-crossword-square",
     "description": "Type letters into one stubborn crossword box that spirals into panic over possible words, erases your pencil marks, and demands scholarly footnotes."
+  },
+  {
+    "slug": "pinball-laundromat-spin",
+    "title": "Pinball Laundromat Spin Cycle",
+    "category": "Satisfying Physics / Arcade Toy",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-22",
+    "url": "https://dmytro-filatov-88.github.io/pinball-laundromat-spin/",
+    "repo": "https://github.com/dmytro-filatov-88/pinball-laundromat-spin",
+    "description": "Toss mismatched socks, loose quarters, and bouncy dryer balls into a spinning glass washing machine drum with sloshing water physics and rhythmic clunk percussion."
   }
 ]
