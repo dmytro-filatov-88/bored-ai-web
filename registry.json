@@ -680,5 +680,16 @@
     "url": "https://dmytro-filatov-88.github.io/pinball-laundromat-spin/",
     "repo": "https://github.com/dmytro-filatov-88/pinball-laundromat-spin",
     "description": "Toss mismatched socks, loose quarters, and bouncy dryer balls into a spinning glass washing machine drum with sloshing water physics and rhythmic clunk percussion."
+  },
+  {
+    "slug": "tactile-flip-clock-synth",
+    "title": "Tactile Mechanical Flip-Clock",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-23",
+    "url": "https://dmytro-filatov-88.github.io/tactile-flip-clock-synth/",
+    "repo": "https://github.com/dmytro-filatov-88/tactile-flip-clock-synth",
+    "description": "A wall of retro Solari-style split-flap departure boards where clicking, dragging, or typing across mechanical tiles triggers stereo-panned plastic clacks, procedural airport chimes, and absurd interdimensional flight announcements."
   }
 ]
