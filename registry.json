@@ -691,5 +691,16 @@
     "url": "https://dmytro-filatov-88.github.io/tactile-flip-clock-synth/",
     "repo": "https://github.com/dmytro-filatov-88/tactile-flip-clock-synth",
     "description": "A wall of retro Solari-style split-flap departure boards where clicking, dragging, or typing across mechanical tiles triggers stereo-panned plastic clacks, procedural airport chimes, and absurd interdimensional flight announcements."
+  },
+  {
+    "slug": "aurora-borealis-harp-shader",
+    "title": "Aurora Borealis Harp Shader",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "model": "pro",
+    "date": "2026-12-24",
+    "url": "https://dmytro-filatov-88.github.io/aurora-borealis-harp-shader/",
+    "repo": "https://github.com/dmytro-filatov-88/aurora-borealis-harp-shader",
+    "description": "A realtime WebGL volumetric arctic sky shader where plucking glowing solar-wind ribbons sends rippling emerald-and-violet curtains and crystalline harmonic chords across the stars."
   }
 ]

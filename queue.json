@@ -1,14 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "Aurora Borealis Harp Shader",
-    "slug": "aurora-borealis-harp-shader",
-    "category": "Generative Art / Shaders",
-    "complexity": "complex",
-    "description": "A realtime WebGL volumetric arctic sky shader where plucking glowing solar-wind ribbons sends rippling emerald-and-violet curtains and crystalline harmonic chords across the stars."
-  },
-  {
-    "rank": 2,
     "title": "Overdramatic Thermostat Dial",
     "slug": "overdramatic-thermostat-dial",
     "category": "Absurd / Interactive Comedy",
@@ -16,7 +8,7 @@
     "description": "Twist a stubborn vintage wall thermostat where every single degree triggers passive-aggressive household lectures, frostbite warnings, or tropical heat-mirage alarms."
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "Overloaded Office Shredder",
     "slug": "overloaded-office-shredder",
     "category": "Absurd / Satire Game",
@@ -24,7 +16,7 @@
     "description": "Feed endless absurd bureaucratic documents, embarrassing emails, and parking tickets into an industrial paper shredder with grinding motor noise, paper crunch physics, and smoke alarms."
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "Domino Slate Architect",
     "slug": "domino-slate-architect",
     "category": "Satisfying Physics / Zen Toy",
@@ -32,7 +24,7 @@
     "description": "Paint winding paths of glossy porcelain dominoes across an endless slate table and tap the first tile to trigger cascading wooden clack arpeggios and chain-reaction toppling physics."
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "Unhelpful Museum Audio Guide",
     "slug": "unhelpful-museum-guide",
     "category": "Absurd / Satire Game",
@@ -40,7 +32,7 @@
     "description": "Tap numbered plaques beside bizarre abstract sculptures while a pompous museum curator whispers wildly inaccurate art history backed by dramatic cello stings."
   },
   {
-    "rank": 6,
+    "rank": 5,
     "title": "Tactile Abacus Looper",
     "slug": "tactile-abacus-looper",
     "category": "Web Audio Madness",
@@ -48,7 +40,7 @@
     "description": "Slide heavy rosewood abacus beads across resonant brass rods to weave polyrhythmic wooden-clack percussion loops and warm marimba overtones."
   },
   {
-    "rank": 7,
+    "rank": 6,
     "title": "Glitchy Time-Travel Clock",
     "slug": "glitchy-time-travel-clock",
     "category": "Generative Art / Shaders",
@@ -56,7 +48,7 @@
     "description": "A WebGL raymarched grandfather clock floating in a temporal vortex where pulling clock hands warps spacetime, bends neon clock gears, and triggers echoing futuristic time chimes."
   },
   {
-    "rank": 8,
+    "rank": 7,
     "title": "Autonomous Rubber Ducky Navigator",
     "slug": "autonomous-rubber-ducky-navigator",
     "category": "Satisfying Physics / Toy",
@@ -64,7 +56,7 @@
     "description": "Guide a self-driving rubber duck across a treacherous desktop obstacle course of spilled coffee cups and paperclips using gentle wind puffs and tilting physics."
   },
   {
-    "rank": 9,
+    "rank": 8,
     "title": "Existential Toaster Diagnostic",
     "slug": "existential-toaster-diagnostic",
     "category": "Absurd / Satire Game",
@@ -72,7 +64,7 @@
     "description": "Run a high-stakes corporate diagnostic test on a burnt toaster that questions your life choices via dot-matrix printouts and blinking LED warning lights."
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "Generative Neon Kaleidoscopic Prism",
     "slug": "generative-neon-kaleidoscopic-prism",
     "category": "Generative Art / Shaders",
@@ -80,7 +72,7 @@
     "description": "A realtime WebGL shader producing hypnotic geometric stained-glass mandalas that react to cursor velocity and multi-voice ambient synth chimes."
   },
   {
-    "rank": 11,
+    "rank": 10,
     "title": "Squeaky Office Chair Orchestra",
     "slug": "squeaky-office-chair-orchestra",
     "category": "Web Audio Madness",
@@ -88,7 +80,7 @@
     "description": "Spin and swivel an ergonomic office chair to trigger synchronized squeaky caster wheels, pneumatic hiss sounds, and funky bassline loops."
   },
   {
-    "rank": 12,
+    "rank": 11,
     "title": "Infinite Bubble Wrap Symphony",
     "slug": "infinite-bubble-wrap-symphony",
     "category": "Web Audio Madness",
@@ -96,7 +88,7 @@
     "description": "Pop endless sheets of glowing tactile bubble wrap where every simultaneous pop triggers cascading arpeggio chimes and satisfying tactile haptic snaps."
   },
   {
-    "rank": 13,
+    "rank": 12,
     "title": "Suspicious Elevator Music Generator",
     "slug": "suspicious-elevator-music-generator",
     "category": "Absurd / Audio Madness",
