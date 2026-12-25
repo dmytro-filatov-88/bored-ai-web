@@ -702,5 +702,16 @@
     "url": "https://dmytro-filatov-88.github.io/aurora-borealis-harp-shader/",
     "repo": "https://github.com/dmytro-filatov-88/aurora-borealis-harp-shader",
     "description": "A realtime WebGL volumetric arctic sky shader where plucking glowing solar-wind ribbons sends rippling emerald-and-violet curtains and crystalline harmonic chords across the stars."
+  },
+  {
+    "slug": "overdramatic-thermostat-dial",
+    "title": "Overdramatic Thermostat Dial",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-25",
+    "url": "https://dmytro-filatov-88.github.io/overdramatic-thermostat-dial/",
+    "repo": "https://github.com/dmytro-filatov-88/overdramatic-thermostat-dial",
+    "description": "Twist a stubborn vintage wall thermostat where every single degree from 45°F to 95°F triggers unique passive-aggressive household lectures, frostbite warnings, eco-guilt spring pushbacks, or tropical heat-mirage alarms with procedural Web Audio sound design."
   }
 ]
