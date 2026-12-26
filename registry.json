@@ -713,5 +713,16 @@
     "url": "https://dmytro-filatov-88.github.io/overdramatic-thermostat-dial/",
     "repo": "https://github.com/dmytro-filatov-88/overdramatic-thermostat-dial",
     "description": "Twist a stubborn vintage wall thermostat where every single degree from 45°F to 95°F triggers unique passive-aggressive household lectures, frostbite warnings, eco-guilt spring pushbacks, or tropical heat-mirage alarms with procedural Web Audio sound design."
+  },
+  {
+    "slug": "overloaded-office-shredder",
+    "title": "Overloaded Office Shredder",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-26",
+    "url": "https://dmytro-filatov-88.github.io/overloaded-office-shredder/",
+    "repo": "https://github.com/dmytro-filatov-88/overloaded-office-shredder",
+    "description": "Feed endless absurd bureaucratic documents, embarrassing emails, and parking tickets into an industrial paper shredder with grinding motor noise, paper crunch physics, and smoke alarms."
   }
 ]
