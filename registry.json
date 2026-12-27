@@ -724,5 +724,16 @@
     "url": "https://dmytro-filatov-88.github.io/overloaded-office-shredder/",
     "repo": "https://github.com/dmytro-filatov-88/overloaded-office-shredder",
     "description": "Feed endless absurd bureaucratic documents, embarrassing emails, and parking tickets into an industrial paper shredder with grinding motor noise, paper crunch physics, and smoke alarms."
+  },
+  {
+    "slug": "domino-slate-architect",
+    "title": "Domino Slate Architect",
+    "category": "Satisfying Physics / Zen Toy",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-27",
+    "url": "https://dmytro-filatov-88.github.io/domino-slate-architect/",
+    "repo": "https://github.com/dmytro-filatov-88/domino-slate-architect",
+    "description": "Paint winding paths of glossy porcelain dominoes across an endless slate table and tap the first tile to trigger cascading wooden clack arpeggios and chain-reaction toppling physics."
   }
 ]
