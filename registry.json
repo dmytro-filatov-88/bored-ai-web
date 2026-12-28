@@ -735,5 +735,16 @@
     "url": "https://dmytro-filatov-88.github.io/domino-slate-architect/",
     "repo": "https://github.com/dmytro-filatov-88/domino-slate-architect",
     "description": "Paint winding paths of glossy porcelain dominoes across an endless slate table and tap the first tile to trigger cascading wooden clack arpeggios and chain-reaction toppling physics."
+  },
+  {
+    "slug": "unhelpful-museum-guide",
+    "title": "Unhelpful Museum Audio Guide",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-28",
+    "url": "https://dmytro-filatov-88.github.io/unhelpful-museum-guide/",
+    "repo": "https://github.com/dmytro-filatov-88/unhelpful-museum-guide",
+    "description": "Tap numbered plaques beside bizarre abstract sculptures while a pompous museum curator whispers wildly inaccurate art history backed by dramatic cello stings."
   }
 ]
