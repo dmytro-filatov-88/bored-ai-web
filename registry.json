@@ -746,5 +746,16 @@
     "url": "https://dmytro-filatov-88.github.io/unhelpful-museum-guide/",
     "repo": "https://github.com/dmytro-filatov-88/unhelpful-museum-guide",
     "description": "Tap numbered plaques beside bizarre abstract sculptures while a pompous museum curator whispers wildly inaccurate art history backed by dramatic cello stings."
+  },
+  {
+    "slug": "tactile-abacus-looper",
+    "title": "Tactile Abacus Looper",
+    "category": "Web Audio Madness",
+    "complexity": "medium",
+    "model": "flash",
+    "date": "2026-12-29",
+    "url": "https://dmytro-filatov-88.github.io/tactile-abacus-looper/",
+    "repo": "https://github.com/dmytro-filatov-88/tactile-abacus-looper",
+    "description": "Slide and flick sculpted rosewood, ebony, and amber-inlaid abacus beads across 8 vibrating brass rods to weave polyrhythmic wooden-clack cascades and stereo-panned marimba overtones."
   }
 ]
