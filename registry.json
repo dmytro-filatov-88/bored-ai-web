@@ -768,5 +768,16 @@
     "url": "https://dmytro-filatov-88.github.io/glitchy-time-travel-clock/",
     "repo": "https://github.com/dmytro-filatov-88/glitchy-time-travel-clock",
     "description": "A WebGL raymarched grandfather clock floating in a temporal vortex where pulling clock hands warps spacetime, bends neon clock gears, and triggers echoing futuristic time chimes."
+  },
+  {
+    "slug": "autonomous-rubber-ducky-navigator",
+    "title": "Autonomous Rubber Ducky Navigator",
+    "category": "Satisfying Physics / Toy",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2026-12-31",
+    "url": "https://dmytro-filatov-88.github.io/autonomous-rubber-ducky-navigator/",
+    "repo": "https://github.com/dmytro-filatov-88/autonomous-rubber-ducky-navigator",
+    "description": "Guide a self-driving rubber duck across a treacherous desktop obstacle course of spilled coffee cups and paperclips using gentle wind puffs and tilting physics."
   }
 ]
