@@ -779,5 +779,16 @@
     "url": "https://dmytro-filatov-88.github.io/autonomous-rubber-ducky-navigator/",
     "repo": "https://github.com/dmytro-filatov-88/autonomous-rubber-ducky-navigator",
     "description": "Guide a self-driving rubber duck across a treacherous desktop obstacle course of spilled coffee cups and paperclips using gentle wind puffs and tilting physics."
+  },
+  {
+    "slug": "existential-toaster-diagnostic",
+    "title": "Existential Toaster Diagnostic",
+    "category": "Absurd / Satire Game",
+    "complexity": "simple",
+    "model": "flash",
+    "date": "2027-01-01",
+    "url": "https://dmytro-filatov-88.github.io/existential-toaster-diagnostic/",
+    "repo": "https://github.com/dmytro-filatov-88/existential-toaster-diagnostic",
+    "description": "Run a high-stakes corporate diagnostic test on a burnt toaster that questions your life choices via dot-matrix printouts and blinking LED warning lights."
   }
 ]
