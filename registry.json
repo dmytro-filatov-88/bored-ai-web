@@ -790,5 +790,16 @@
     "url": "https://dmytro-filatov-88.github.io/existential-toaster-diagnostic/",
     "repo": "https://github.com/dmytro-filatov-88/existential-toaster-diagnostic",
     "description": "Run a high-stakes corporate diagnostic test on a burnt toaster that questions your life choices via dot-matrix printouts and blinking LED warning lights."
+  },
+  {
+    "slug": "generative-neon-kaleidoscopic-prism",
+    "title": "Generative Neon Kaleidoscopic Prism",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "model": "inherit",
+    "date": "2027-01-02",
+    "url": "https://dmytro-filatov-88.github.io/generative-neon-kaleidoscopic-prism/",
+    "repo": "https://github.com/dmytro-filatov-88/generative-neon-kaleidoscopic-prism",
+    "description": "A realtime WebGL shader producing hypnotic geometric stained-glass mandalas that react to cursor velocity and multi-voice ambient synth chimes."
   }
 ]

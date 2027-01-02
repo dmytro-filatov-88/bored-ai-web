@@ -1,14 +1,6 @@
 [
   {
     "rank": 1,
-    "title": "Generative Neon Kaleidoscopic Prism",
-    "slug": "generative-neon-kaleidoscopic-prism",
-    "category": "Generative Art / Shaders",
-    "complexity": "complex",
-    "description": "A realtime WebGL shader producing hypnotic geometric stained-glass mandalas that react to cursor velocity and multi-voice ambient synth chimes."
-  },
-  {
-    "rank": 2,
     "title": "Squeaky Office Chair Orchestra",
     "slug": "squeaky-office-chair-orchestra",
     "category": "Web Audio Madness",
@@ -16,7 +8,7 @@
     "description": "Spin and swivel an ergonomic office chair to trigger synchronized squeaky caster wheels, pneumatic hiss sounds, and funky bassline loops."
   },
   {
-    "rank": 3,
+    "rank": 2,
     "title": "Infinite Bubble Wrap Symphony",
     "slug": "infinite-bubble-wrap-symphony",
     "category": "Web Audio Madness",
@@ -24,7 +16,7 @@
     "description": "Pop endless sheets of glowing tactile bubble wrap where every simultaneous pop triggers cascading arpeggio chimes and satisfying tactile haptic snaps."
   },
   {
-    "rank": 4,
+    "rank": 3,
     "title": "Suspicious Elevator Music Generator",
     "slug": "suspicious-elevator-music-generator",
     "category": "Absurd / Audio Madness",
@@ -32,7 +24,7 @@
     "description": "Customize vintage elevator bossa nova loops by twisting jittery knobs that occasionally summon dramatic opera vocals or ominous police sirens."
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "Sentient Desk Plant Monologue",
     "slug": "sentient-desk-plant-monologue",
     "category": "Absurd / Interactive Comedy",
@@ -40,7 +32,7 @@
     "description": "A lonely potted desk fern that passive-aggressively comments on your typing speed and posture via dramatic leaf quivers and whispered synthetic moans."
   },
   {
-    "rank": 6,
+    "rank": 5,
     "title": "Overloaded Filing Cabinet Tetris",
     "slug": "overloaded-filing-cabinet-tetris",
     "category": "Satisfying Physics / Arcade Toy",
@@ -48,7 +40,7 @@
     "description": "Jam overflowing folders, crumpled tax forms, and rogue staplers into a bulging metal filing cabinet drawer before the spring mechanism violently ejects everything."
   },
   {
-    "rank": 7,
+    "rank": 6,
     "title": "Kinetic Neon Pendulum Shader",
     "slug": "kinetic-neon-pendulum-shader",
     "category": "Generative Art / Shaders",
@@ -56,7 +48,7 @@
     "description": "A mesmerizing WebGL raymarched pendulum simulation glowing in ultraviolet neon light, where dragging your cursor creates rippling spacetime waves and harmonic ambient synth pads."
   },
   {
-    "rank": 8,
+    "rank": 7,
     "title": "Chaotic Rubber Duck Regatta",
     "slug": "chaotic-rubber-duck-regatta",
     "category": "Satisfying Physics / Toy",
@@ -64,7 +56,7 @@
     "description": "Tilt a turbulent virtual bathtub filled with rubber ducks, floating soap bars, and rogue shampoo bottles while listening to sloshing water audio and squeaky quacks."
   },
   {
-    "rank": 9,
+    "rank": 8,
     "title": "Glitchy Vending Machine Slap",
     "slug": "glitchy-vending-machine-slap",
     "category": "Absurd / Interactive Comedy",
@@ -72,11 +64,59 @@
     "description": "Deliver tactical hip-checks and glass-rattling slaps to a glitchy snack machine to dislodge stuck potato chips without triggering the screeching anti-theft alarm siren."
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "Modular Synth Kitchen Sink",
     "slug": "modular-synth-kitchen-sink",
     "category": "Web Audio Madness",
     "complexity": "medium",
     "description": "Patch virtual audio cables between dripping faucets, garbage disposals, and clattering silverware to compose bizarre experimental techno tracks and bubbly water rhythms."
+  },
+  {
+    "rank": 10,
+    "title": "Infinite Paperclip Sculptor",
+    "slug": "infinite-paperclip-sculptor",
+    "category": "Satisfying Physics / Zen Toy",
+    "complexity": "simple",
+    "description": "Bend and twist a seemingly endless metallic wire into impossible minimalist sculptures that chime with soothing tuning-fork resonance when touched."
+  },
+  {
+    "rank": 11,
+    "title": "Overheated Laptop Fan Symphony",
+    "slug": "overheated-laptop-fan-symphony",
+    "category": "Web Audio Madness",
+    "complexity": "simple",
+    "description": "Push an interactive vintage laptop's CPU to 100% capacity with frantic cursor spinning, escalating whining fan speeds, and thermal throttle drum loops."
+  },
+  {
+    "rank": 12,
+    "title": "Suspicious Toast Launcher",
+    "slug": "suspicious-toast-launcher",
+    "category": "Absurd / Arcade Toy",
+    "complexity": "simple",
+    "description": "Load buttered toast into a medieval catapult aimed at a morning office window, adjusting tension coils and wind drift to score direct hits on your boss's coffee mug."
+  },
+  {
+    "rank": 13,
+    "title": "Wobbly Gelatin Architecture",
+    "slug": "wobbly-gelatin-architecture",
+    "category": "Satisfying Physics / Toy",
+    "complexity": "medium",
+    "description": "Build towering skyscrapers out of brightly colored jelly blocks that wobble, slosh, and jiggle violently when prodded by cursor earthquakes or bouncing gummy bears."
+  },
+  {
+    "rank": 14,
+    "title": "Glitchy Copy-Paste Abyss",
+    "slug": "glitchy-copy-paste-abyss",
+    "category": "Absurd / Interactive Comedy",
+    "complexity": "medium",
+    "description": "Select, copy, and paste floating blocks of meaningless corporate jargon that multiply into chaotic recursive fractals, recursive dialogue boxes, and echoing clipboard error chimes."
+  },
+  {
+    "rank": 15,
+    "title": "Relativistic Neon Warp Shader",
+    "slug": "relativistic-neon-warp-shader",
+    "category": "Generative Art / Shaders",
+    "complexity": "complex",
+    "description": "A mesmerizing WebGL shader simulating faster-than-light warp speed through a neon starfield, where dragging your cursor bends space-time curvature into glowing chromatic aberration rings and ambient drone pads."
   }
 ]
